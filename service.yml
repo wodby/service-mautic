@@ -11,8 +11,8 @@ labels:
 # The prebuilt wodby/mautic image: Mautic, Apache and PHP-FPM in one container.
 options:
 - version: '7'
-  tag: 7-r9
-  digest: sha256:0bc5eb57e4ae532afd91a6acb805a05ac8b8a1739800100914831e5da3f73b30
+  tag: 7-r10
+  digest: sha256:5257a262f74747d955d2d4ebc454788b600aa700284cfc690cf8fb6f4a17f13b
   default: true
 
   eol: '2026-09-30T00:00:00+00:00'
