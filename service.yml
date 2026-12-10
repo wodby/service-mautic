@@ -15,7 +15,6 @@ options:
   digest: sha256:5257a262f74747d955d2d4ebc454788b600aa700284cfc690cf8fb6f4a17f13b
   default: true
 
-  eol: '2026-09-30T00:00:00+00:00'
 endpoints:
 - name: http
   ports:
